@@ -276,8 +276,8 @@ def _classify_cell(cell_bgr, gray_path=None):
 
 
 def _crop_to_board(img):
-    """Crop to the centre third of the frame in both dimensions.
-    The board is positioned in the centre of the camera view, and this
+    """Crop to the center third of the frame in both dimensions.
+    The board is positioned in the center of the camera view, and this
     eliminates the pen arm (near the home corner) and blank margins."""
     h, w = img.shape[:2]
     x0, x1 = w // 4, 3 * w // 4
@@ -287,7 +287,7 @@ def _crop_to_board(img):
     annotated = img.copy()
     cv2.rectangle(annotated, (x0, y0), (x1, y1), (0, 255, 0), 3)
     cv2.imwrite("debug_box.jpg", annotated)
-    print(f"Centre crop: ({x0},{y0}) → ({x1},{y1})")
+    print(f"Center crop: ({x0},{y0}) → ({x1},{y1})")
 
     return img[y0:y1, x0:x1]
 
@@ -475,7 +475,7 @@ def reset_game():
 def motor_ready_post():
     global motor_ready
     motor_ready = True
-    print("Motor signalled ready — scanning can begin.")
+    print("Motor signaled ready — scanning can begin.")
     return jsonify({"status": "ok"})
 
 

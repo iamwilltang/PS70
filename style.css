@@ -707,7 +707,7 @@ h3.project-title {
 
  /* --- About body --- */
  /* Short bio next to a tall portrait reads as empty space, so cap the
-    photo and centre the two columns against each other. */
+    photo and center the two columns against each other. */
 .about-row {
     display: flex;
     flex-wrap: wrap;

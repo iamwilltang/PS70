@@ -31,9 +31,9 @@ Doing a static-first approach keeps hosting cheap and removes operational comple
 | Layer | Details |
 |-------|---------|
 | Layout | Hand-rolled semantic HTML5 + Bootstrap 3 grid. |
-| Theme | Custom `style.css` overrides; colour palette switchable via `/assets/theme-color/*.css`. |
+| Theme | Custom `style.css` overrides; color palette switchable via `/assets/theme-color/*.css`. |
 | Animation | Pre-loader spinner defined in CSS, removed after JS `loaded` class. WOW.js + Animate.css for scroll; Typed.js for hero text. |
-| Interaction | `main.js` orchestrates sticky-header, smooth-scroll, counters, MixItUp filter and plugin initialisation. |
+| Interaction | `main.js` orchestrates sticky-header, smooth-scroll, counters, MixItUp filter and plugin initialization. |
 
 ### Why Bootstrap 3 (not 5)?
 
@@ -52,7 +52,7 @@ Doing a static-first approach keeps hosting cheap and removes operational comple
 
 Security considerations:
 
-* Client-side validator prevents empty fields, but _server-side_ regex also sanitises e-mail.  
+* Client-side validator prevents empty fields, but _server-side_ regex also sanitizes e-mail.  
 * `htmlspecialchars()` used on message body before interpolation.  
 * Would add CSRF token and rate-limiter if scaling beyond personal use.
 

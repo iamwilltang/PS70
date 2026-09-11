@@ -7,7 +7,7 @@ Live at <https://williamxtang.com/>
 | Path | What it is |
 |---|---|
 | `index.html` | The personal site — hero, about, selected work, writing, contact. |
-| `style.css` | Styles for the personal site. Accent colour lives in `assets/theme-color/color_1.css`. |
+| `style.css` | Styles for the personal site. Accent color lives in `assets/theme-color/color_1.css`. |
 | `assets/` | Images, fonts, and JS for the personal site. |
 | `ps70.html` | Index of the digital fabrication archive. |
 | `ps70-style.css` | Styles for every fabrication page. |
