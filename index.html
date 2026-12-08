@@ -135,7 +135,7 @@
 
                     <div class="col-md-6 col-md-offset-1 col-sm-7">
                         <div class="about-body">
-                            <p>I'm a junior at Harvard studying physics and philosophy. Most of my time goes into building stuff &mdash; lately quantum optics, drones, and space hardware.</p>
+                            <p>I'm a junior at Harvard studying physics and philosophy. Most of my time goes into building stuff &mdash; lately parts for a quantum computer, a drone, and a satellite.</p>
 
                             <p>Before Harvard, I was a nationally ranked Congressional debater and later ran the largest high-school debate team in the nation. These days I sing with the Harvard Glee Club, where I'm CFO and manage a $130K+ annual budget. I also box, play piano, and spend way too much time reading philosophy.</p>
 
@@ -174,9 +174,9 @@
                             <a class="project-media" href="#" data-toggle="modal" data-target="#projectSemeghini"
                                style="background-image: url(assets/img/work/semeghini-bench.jpg);" aria-label="Beam-steering test bench, technical details"></a>
                             <div class="project-body">
-                                <span class="project-meta">Semeghini Group &middot; HCRP &middot; 2025&ndash;present</span>
-                                <h3 class="project-title">Picking the mirror that moves single atoms</h3>
-                                <p>Optical tweezers hold neutral atoms in a laser beam and move them by steering that beam, so the mirror doing the steering sets how stable the whole thing is. I built the bench that measured it, characterized three galvanometer mirrors, and wrote the Python that generated the waveforms and computed the stability metrics. The one I selected holds to under 15 &micro;rad of DC jitter and settles in about 5 ms.</p>
+                                <span class="project-meta">Semeghini Group, Harvard &middot; Quantum Computing &middot; 2025&ndash;present</span>
+                                <h3 class="project-title">Refilling a quantum computer without stopping it</h3>
+                                <p>A neutral-atom quantum computer keeps losing atoms as it works, which caps how big it can grow and how fast it can run. The lab I work in is building one that refills itself mid-run: fresh atoms are prepared off to the side, then carried about 500 &micro;m into place by a laser beam that a fast mirror steers. I chose that mirror. I built the bench that tested three candidates, and the one I picked holds steady to under 15 &micro;rad (less than a hair's width seen from five meters away) and settles in about 5 ms.</p>
                                 <a href="#" class="project-link" data-toggle="modal" data-target="#projectSemeghini">Technical details</a>
                             </div>
                         </div>
@@ -246,10 +246,11 @@
                     <div class="modal-content">
                         <div class="modal-header">
                             <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
-                            <h4 class="modal-title">Picking the mirror that moves single atoms</h4>
+                            <h4 class="modal-title">Refilling a quantum computer without stopping it</h4>
                         </div>
                         <div class="modal-body">
-                            <p>An optical tweezer traps a single neutral atom in a tightly focused laser beam. To move the atom, you move the beam — so a galvanometer mirror does the steering, and the mirror's stability becomes the atom's stability. Datasheets do not answer that question, so I built a bench to measure it: a quadrant photodiode at the end of a 300 mm propagation path, turning where the spot lands into a voltage I could log.</p>
+                            <p>A neutral-atom quantum computer stores each qubit in a single atom, held in a tightly focused laser beam called an optical tweezer. Atoms get lost as it runs, to collisions with leftover gas and to the imaging that reads them out, and those losses cap how big it can grow, how fast it can cycle, and how long a computation can last. The Semeghini Group's new platform is built to replace them without stopping: fresh atoms are imaged and prepared in a reservoir, moved about 500 &micro;m to sit beside the working array, and slotted in while the computation continues. The lab is aiming for experiment cycles ten times faster.</p>
+                            <p>To move an atom, you move its beam. A galvanometer mirror does the steering, so the mirror's stability becomes the atom's. That is the hard part: a <a href="https://doi.org/10.1103/PhysRevLett.105.170502" target="_blank" rel="noopener noreferrer">2010 study</a> that moved atoms with a scanning mirror found that when the mirror overshoots and rings around its target, it heats the atoms and loses them. Datasheets don't say how a mirror behaves at that level, so I built a bench to measure it: a quadrant photodiode at the end of a 300 mm propagation path, turning where the spot lands into a voltage I could log.</p>
                             <p>I calibrated voltage-to-angle for three candidates, then characterized each one with the mirror off, holding at DC, and under square-wave drive at 100 Hz, 1 kHz and 10 kHz. A single-element photodiode ran in parallel to confirm the differences were real and not artifacts of the quadrant-photodiode processing.</p>
                             <table class="spec-table">
                                 <thead>
